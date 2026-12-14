@@ -1,0 +1,22 @@
+{
+  "name": "tempo-pista",
+  "version": "1.0.0",
+  "description": "Track timing with two phones, synchronized start cues and a camera at the finish line.",
+  "author": "Joaquín (@FrenchBulldogDev)",
+  "license": "MIT",
+  "homepage": "https://tempo-pista.jl2525034.workers.dev",
+  "repository": "github:FrenchBulldogDev/tempo-pista",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev --port 8787",
+    "deploy": "wrangler deploy",
+    "test": "node --test test/*.test.js",
+    "test:e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@fontsource-variable/geist": "^5.3.1",
+    "@playwright/test": "^1.65.1",
+    "wrangler": "^4.173.1"
+  }
+}

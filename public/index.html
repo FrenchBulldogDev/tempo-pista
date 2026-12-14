@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f7f8f5">
+  <title>Tempo · Track timing</title>
+  <link rel="icon" href="/tempo.svg">
+  <link rel="preload" href="/geist.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="history" viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2.2 7M3 5v6h6m3-4v5l3 2"/></symbol>
+    <symbol id="help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M9.4 9a2.7 2.7 0 1 1 4.2 2.3c-1.3.9-1.6 1-1.6 2.1m0 3.2v.1"/></symbol>
+    <symbol id="sound" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3zm13-1a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></symbol>
+    <symbol id="camera" viewBox="0 0 24 24"><path d="M4 7h3l2-3h6l2 3h3q2 0 2 2v9q0 2-2 2H4q-2 0-2-2V9q0-2 2-2Z"/><circle cx="12" cy="13" r="3.5"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="link" viewBox="0 0 24 24"><path d="m9 15 6-6M11 6l2-2a5 5 0 0 1 7 7l-3 3M7 10l-3 3a5 5 0 0 0 7 7l2-2"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M4 16q-1 0-1-2V5q0-2 2-2h9q2 0 2 1"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="M6 4v16l14-8Z"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="timer" viewBox="0 0 24 24"><circle cx="12" cy="14" r="8"/><path d="M10 2h4m-2 4V2m6 6 2-2m-8 8 3-3"/></symbol>
+  </svg>
+  <header>
+    <nav>
+      <a class="brand" href="/" aria-label="Tempo, home" data-label="home"><img src="/tempo.svg" alt="">Tempo</a>
+      <label class="language">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M3 12h18"/></svg>
+        <span id="languageCode" aria-hidden="true">EN</span>
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
+        <select id="language" data-label="language" aria-label="Language">
+          <option value="en" lang="en">English</option>
+          <option value="es" lang="es">Español</option>
+          <option value="it" lang="it">Italiano</option>
+          <option value="fr" lang="fr">Français</option>
+          <option value="ja" lang="ja">日本語</option>
+          <option value="zh" lang="zh-Hans">简体中文</option>
+          <option value="ko" lang="ko">한국어</option>
+        </select>
+      </label>
+      <button data-action="history" data-label="history" aria-label="History"><svg><use href="#history"/></svg><span data-i18n="history">History</span></button>
+      <button data-action="help" aria-label="Help" data-label="help"><svg><use href="#help"/></svg><span data-i18n="help">Help</span></button>
+    </nav>
+  </header>
+  <main>
+    <section id="home">
+      <div class="intro">
+        <h1 data-i18n="heading">New session</h1>
+        <p data-i18n="subtitle">Choose how you’ll use this phone.</p>
+      </div>
+      <div class="roles">
+        <article>
+          <div class="art"></div>
+          <div class="content">
+            <h2><span class="icon"><svg><use href="#sound"/></svg></span><span data-i18n="start">Start</span></h2>
+            <p data-i18n="startIntro">Generate a pairing code and control the start signals.</p>
+            <button class="primary" data-action="create"><span data-i18n="create">Create session</span> <svg><use href="#arrow"/></svg></button>
+          </div>
+        </article>
+        <article class="finish">
+          <div class="art"></div>
+          <div class="content">
+            <h2><span class="icon"><svg><use href="#camera"/></svg></span><span data-i18n="finish">Finish</span></h2>
+            <p data-i18n="finishIntro">Use the camera to detect finish line crossings and record times.</p>
+            <button class="primary" data-action="join"><span data-i18n="join">Enter code</span> <svg><use href="#arrow"/></svg></button>
+          </div>
+        </article>
+      </div>
+      <p class="note"><svg><use href="#link"/></svg> <span data-i18n="needs">You’ll need two phones with internet access.</span></p>
+    </section>
+    <section id="session" hidden>
+      <div class="row top"><h2 id="role"></h2><button class="light" data-action="exit" data-i18n="exit">Leave</button></div>
+      <article class="panel">
+        <div id="pairing">
+          <div class="label" data-i18n="code">Pairing code</div>
+          <button id="code" data-action="copy" title="Copy code"></button>
+          <p id="instructions"></p>
+        </div>
+        <div class="status"><i></i><span id="status" role="status"></span></div>
+        <div id="startControls" hidden>
+          <div class="row detail"><span data-i18n="signals">Ready · Set · Beep</span><button data-action="test"><svg><use href="#sound"/></svg><span data-i18n="testSound">Test sound</span></button></div>
+          <p data-i18n="delay">The beep comes 1 to 5 seconds after “Set”, at random.</p>
+        </div>
+        <div id="finishControls" hidden>
+          <div id="cameraOff">
+            <p data-i18n="position">Mount the phone beside the track at chest height. Then adjust the line on the screen.</p>
+            <button class="primary" data-action="camera"><svg><use href="#camera"/></svg><span data-i18n="camera">Enable camera</span></button>
+            <button class="text" data-action="manual" data-i18n="manualOnly">Use manual timing only</button>
+          </div>
+          <div id="cameraOn" hidden>
+            <div class="preview">
+              <video muted playsinline autoplay></video>
+              <svg id="guide" xmlns="http://www.w3.org/2000/svg" aria-label="Finish line" data-label="line" role="group">
+                <line class="shadow"/><line class="segment"/>
+                <g data-point="0" role="button" aria-label="First endpoint" data-label="firstPoint" tabindex="0"><circle r="21"/><circle r="9"/></g>
+                <g data-point="1" role="button" aria-label="Second endpoint" data-label="lastPoint" tabindex="0"><circle r="21"/><circle r="9"/></g>
+                <g data-point="2" role="button" aria-label="Move the entire line" data-label="move" tabindex="0"><circle r="19"/><circle r="13"/><path d="M-7 0H7M0-7V7m-3-3 3 3 3-3M-3-4l3-3 3 3"/></g>
+              </svg>
+            </div>
+            <div id="adjust" hidden>
+              <p data-i18n="drag">Drag either end to adjust the line or the center to move it.</p>
+              <div class="row"><button class="light" data-action="center" data-i18n="center">Center</button>
+                <button class="primary" data-action="confirmLine"><svg><use href="#check"/></svg><span data-i18n="confirm">Confirm line</span></button>
+              </div>
+            </div>
+            <button id="editLine" class="light" data-action="editLine" hidden data-i18n="edit">Adjust finish line</button>
+            <div class="row detail"><label for="sensitivity" data-i18n="sensitivity">Sensitivity</label><select id="sensitivity" aria-describedby="sensitivityHint"><option value="low" data-i18n="low">Low</option><option value="medium" selected data-i18n="medium">Medium</option><option value="high" data-i18n="high">High</option></select>
+            <button data-action="switch" data-i18n="switch">Flip camera</button></div>
+            <p id="sensitivityHint" aria-live="polite"></p>
+            <p id="detection" role="status"></p>
+          </div>
+        </div>
+        <div id="timing" hidden>
+          <div class="label" id="phase"></div>
+          <div id="timerDisplay"></div>
+          <p id="startTime"></p>
+        </div>
+        <button class="primary" id="action" data-action="action" disabled></button>
+        <p id="warning" role="alert"></p>
+      </article>
+      <article class="panel" id="results" hidden></article>
+      <p class="note"><span data-i18n="awake">Keep both phones unlocked with the app visible.</span></p>
+    </section>
+  </main>
+  <dialog aria-labelledby="dialogTitle">
+    <div class="row"><h2 id="dialogTitle"></h2><button aria-label="Close" data-label="close" data-action="close"><svg><use href="#close"/></svg></button></div>
+    <div id="dialogBody"></div>
+  </dialog>
+  <div id="toast" role="status" hidden></div>
+</body>
+</html>

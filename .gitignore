@@ -1,0 +1,42 @@
+# Dependencias y compilación
+node_modules/
+dist/
+build/
+.cache/
+.npm/
+*.tsbuildinfo
+
+# Estado local de Wrangler, credenciales y archivos de entorno
+.wrangler/
+.dev.vars*
+.env*
+!.env.example
+!.dev.vars.example
+.npmrc
+*.pem
+*.key
+*.pfx
+*.p12
+*.crt
+*.local
+
+# Pruebas, perfiles de navegador y registros
+test-results/
+playwright-report/
+blob-report/
+playwright/.auth/
+coverage/
+*.log
+*.sqlite*
+*.db
+*.db-*
+
+# Archivos locales y de editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+.codex/
+tmp/
