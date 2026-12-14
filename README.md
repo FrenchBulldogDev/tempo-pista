@@ -1,74 +1,74 @@
 <p align="center">
-  <a href="https://tempo-pista.jl2525034.workers.dev/"><img src="docs/tempo.png" width="100%" alt="Tempo · Cronometraje de atletismo con dos celulares"></a>
+  <a href="https://tempo-pista.jl2525034.workers.dev/"><img src="docs/tempo.png" width="100%" alt="Tempo · Track timing with two phones"></a>
 </p>
 
 <p align="center">
-  <strong>Español</strong> · <a href="README.en.md">English</a>
+  <strong>English</strong> · <a href="README.es.md">Español</a>
 </p>
 
-<h1 align="center">Cronometrá tu carrera con dos celulares</h1>
+<h1 align="center">Time a race with two phones</h1>
 
 <p align="center">
-  Uno da la salida. El otro detecta cada cruce, toma una foto y comparte el tiempo.<br>
-  Funciona desde el navegador, sin instalar una app ni crear una cuenta.
+  One phone gives the start signal. The other detects crossings, takes photos and shares finish times.<br>
+  Open Tempo in your browser. No app installation or account required.
 </p>
 
 <p align="center">
-  <a href="https://tempo-pista.jl2525034.workers.dev/"><strong>Abrir Tempo ↗</strong></a> &nbsp; · &nbsp;
-  <a href="#en-la-pista">Cómo usarlo</a> &nbsp; · &nbsp;
-  <a href="#publicar-tu-propia-copia">Publicar tu copia</a> &nbsp; · &nbsp;
+  <a href="https://tempo-pista.jl2525034.workers.dev/"><strong>Open Tempo ↗</strong></a> &nbsp; · &nbsp;
+  <a href="#at-the-track">How to use it</a> &nbsp; · &nbsp;
+  <a href="#deploy-your-own-copy">Deploy your own copy</a> &nbsp; · &nbsp;
   <a href="LICENSE">MIT</a>
 </p>
 
 <p align="center">
-  <a href="https://deploy.workers.cloudflare.com/?url=https://github.com/FrenchBulldogDev/tempo-pista"><img src="https://deploy.workers.cloudflare.com/button" alt="Publicar Tempo en Cloudflare" height="38"></a>
+  <a href="https://deploy.workers.cloudflare.com/?url=https://github.com/FrenchBulldogDev/tempo-pista"><img src="https://deploy.workers.cloudflare.com/button" alt="Deploy to Cloudflare" height="38"></a>
 </p>
 
-## En la pista
+## At the track
 
-<a href="https://tempo-pista.jl2525034.workers.dev/"><img align="right" width="116" src="docs/open.png" alt="QR para abrir Tempo en los dos celulares"></a>
+<a href="https://tempo-pista.jl2525034.workers.dev/"><img align="right" width="116" src="docs/open.png" alt="Scan to open Tempo on both phones"></a>
 
-**Escaneá el QR con ambos celulares** o abrí [Tempo](https://tempo-pista.jl2525034.workers.dev/) en los dos. Necesitan internet, pero pueden estar en redes distintas. Dejá la app visible y las pantallas desbloqueadas.
+**Scan this QR code on both phones** or open [Tempo](https://tempo-pista.jl2525034.workers.dev/) on each one. Both phones need internet access. They can use different networks. Keep the screens unlocked and the app visible.
 
-La primera vez vas a ver la interfaz en inglés. Tocá el **globo** de arriba y elegí **Español**. Cada celular recuerda su idioma.
+Use the globe icon to switch between English, Spanish, Italian, French, Japanese, Simplified Chinese and Korean. Each phone remembers its own language.
 
 <br clear="right">
 
-| 1 · Salida | 2 · Meta | 3 · Resultados |
+| 1 · Start | 2 · Finish | 3 · Results |
 | :---: | :---: | :---: |
-| ![Salida con código y prueba de sonido](docs/start-es.png) | ![Ajuste de la línea verde sobre una pista simulada](docs/finish-es.png) | ![Cuatro marcas de ejemplo en el historial](docs/times-es.png) |
+| ![Pairing code and sound test](docs/start-en.png) | ![Adjustable line over a simulated track](docs/finish-en.png) | ![Four sample finish times](docs/times-en.png) |
 
-<sub>Capturas de Tempo con una pista simulada y marcas de ejemplo. El código de la imagen ya venció.</sub>
+<sub>Tempo screenshots with a simulated track and sample times. The pairing code shown here has expired.</sub>
 
-1. **En Salida**, tocá **Crear sesión** y **Probar sonido**. Subí el volumen y compartí los seis caracteres con quien esté en Meta.
-2. **En Meta**, tocá **Ingresar código**, escribí el código y activá la cámara. Fijá el celular al costado de la pista, en la prolongación de la línea de llegada y a la altura del torso.
-3. **Ajustá la línea verde.** Arrastrá el centro para moverla y los extremos para inclinarla o acortarla. Cubrí el recorrido de los torsos y evitá el público. Dejá la línea libre un segundo y probá un cruce. Cuando veas *Cruce de prueba detectado*, tocá **Confirmar línea**.
-4. **En Salida**, tocá **Iniciar carrera**. Vas a escuchar «Ready», «Set» y, después de una pausa aleatoria de entre uno y cinco segundos, un bip. El tiempo empieza con el bip.
-5. **Después del último cruce**, verificá que las marcas aparezcan en ambos equipos y tocá **Finalizar carrera** en Salida. En **Historial** podés ver los tiempos. En el celular de Meta también podés abrir y descargar las fotos.
+1. At **Start**, tap **Create session** and **Test sound**. Turn up the volume and share the six-character code with the person at the finish.
+2. At **Finish**, tap **Enter code**, type the code and enable the camera. Mount the phone beside the track, in line with the finish and at chest height.
+3. **Adjust the green line.** Drag its center to move it. Drag the ends to change its angle or length. Cover the runners’ torsos and keep spectators out of the detection area. Keep the line clear for a second, then try a crossing. Once you see *Test crossing detected*, tap **Confirm line**.
+4. On the start phone, tap **Start race**. You’ll hear “Ready”, “Set” and, after a random delay of one to five seconds, a beep. Timing starts at the beep.
+5. **After the last crossing**, check that both phones show all the times, then tap **End race** on the start phone. Open **History** on either phone to review results. Use the finish phone to view and download photos.
 
-Podés iniciar otra carrera con el mismo enlace. Si preferís tomar tiempos a mano, elegí **Usar solo registro manual** en Meta.
+Start another race without pairing again. For manual timing, choose **Use manual timing only** on the finish phone.
 
-## Publicar tu propia copia
+## Deploy your own copy
 
-Si solo querés entrenar, usá [la app publicada](https://tempo-pista.jl2525034.workers.dev/). Estos pasos son para tener una dirección propia, por ejemplo la de tu club.
+To use Tempo right away, open [the live app](https://tempo-pista.jl2525034.workers.dev/). Follow these steps if you want your own website for a club or training group.
 
-### Opción 1 · Desde el navegador
+### Option 1 · In a browser
 
-Necesitás una cuenta de [GitHub](https://github.com/signup) y otra de [Cloudflare](https://dash.cloudflare.com/sign-up).
+You’ll need a [GitHub account](https://github.com/signup) and a [Cloudflare account](https://dash.cloudflare.com/sign-up).
 
-[![Publicar en Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/FrenchBulldogDev/tempo-pista)
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/FrenchBulldogDev/tempo-pista)
 
-1. Tocá **Deploy to Cloudflare**. Iniciá sesión en Cloudflare y elegí la cuenta que va a alojar la app.
-2. Conectá tu GitHub cuando te lo pida y elegí dónde guardar la copia del proyecto.
-3. Elegí un nombre disponible, por ejemplo `tempo-mi-club`. Si te pide crear un subdominio `workers.dev`, seguí las indicaciones de Cloudflare.
-4. Conservá la configuración del proyecto y confirmá el despliegue. Cloudflare prepara el servidor y la sala que conecta los teléfonos a partir de [wrangler.jsonc](wrangler.jsonc). No hay claves de la app que completar.
-5. Cuando termine, abrí el enlace HTTPS del Worker. Se verá parecido a `https://tempo-mi-club.tu-cuenta.workers.dev`. **Compartí esa misma dirección con ambos celulares.**
+1. Click **Deploy to Cloudflare**. Sign in and choose the Cloudflare account that will host the app.
+2. Connect your GitHub account when prompted and choose where to save your copy of the project.
+3. Pick an available name such as `tempo-my-club`. If asked to create a `workers.dev` subdomain, follow Cloudflare’s prompts.
+4. Keep the project settings and confirm deployment. Cloudflare uses [wrangler.jsonc](wrangler.jsonc) to set up the server and the room that connects the two phones. Tempo needs no application secrets.
+5. Open the Worker’s HTTPS address. It will look like `https://tempo-my-club.your-account.workers.dev`. **Use that same address on both phones.**
 
-[Guía oficial del botón de Cloudflare](https://developers.cloudflare.com/workers/platform/deploy-buttons/)
+[Cloudflare’s deployment button guide](https://developers.cloudflare.com/workers/platform/deploy-buttons/)
 
-### Opción 2 · Desde tu computadora
+### Option 2 · From your computer
 
-Instalá [Node.js 24 con npm](https://nodejs.org/) y [Git](https://git-scm.com/downloads). Abrí una terminal en la carpeta donde querés descargar el proyecto y ejecutá una línea por vez.
+Install [Node.js 24 with npm](https://nodejs.org/) and [Git](https://git-scm.com/downloads). Open a terminal in the folder where you want to download the project. Run each line separately.
 
 ```sh
 git clone https://github.com/FrenchBulldogDev/tempo-pista.git
@@ -77,50 +77,50 @@ npm ci
 npx wrangler login
 ```
 
-Aceptá el acceso en el navegador y volvé a la terminal. En [wrangler.jsonc](wrangler.jsonc), cambiá el primer campo `name` si querés otro nombre o ya tenés un Worker llamado `tempo-pista`. Dejá el resto igual. Para publicar, ejecutá
+Approve the request in your browser and return to the terminal. In [wrangler.jsonc](wrangler.jsonc), change the first `name` field if you prefer a different name or already have a Worker named `tempo-pista`. Leave the rest as it is. Run the deployment command.
 
 ```sh
 npm run deploy
 ```
 
-Al finalizar, la terminal te muestra la dirección HTTPS. Para publicar cambios desde esta misma carpeta, repetí `npm run deploy`.
+The terminal will print your HTTPS address. To publish updates from the same folder, run `npm run deploy` again.
 
-> **Comprobá el enlace.** Abrí tu URL en dos celulares, creá una sesión en uno e ingresá el código en el otro. Elegí registro manual para probar sin cámara. Cuando se habilite **Iniciar carrera**, hacé una salida y marcá una llegada. El tiempo debe coincidir en los dos equipos.
+> **Check the connection.** Open your address on both phones. Create a session on one and enter its code on the other. Choose manual timing to test without a camera. Once **Start race** is enabled, start a race and record a finish. Both phones should show the same time.
 
-## Si algo falla
+## Troubleshooting
 
-| Qué pasa | Qué probar |
+| Problem | What to try |
 | --- | --- |
-| La cámara no abre | Usá el enlace HTTPS y permití el acceso a la cámara desde el navegador. Cerrá otras apps que estén usándola. |
-| El botón de salida sigue gris | Confirmá la línea en Meta o elegí registro manual. Esperá a que los relojes se sincronicen. |
-| Se pierden cruces o aparecen marcas de más | Empezá en **Media**. Subí a **Alta** si los corredores pasan lejos. Bajá a **Baja** si las sombras producen falsas llegadas. |
-| La web abre, pero no conecta | Verificá que ambos equipos estén en la misma dirección y que hayas desplegado el proyecto completo. GitHub Pages o subir solo `public/` deja afuera el servidor de enlace. |
-| Se interrumpió la conexión | Mantené ambas pantallas abiertas. Esperá que las marcas pendientes lleguen a Salida antes de finalizar. |
+| Camera won’t open | Use the HTTPS link, grant camera access in the browser and close other apps using the camera. |
+| Start button stays gray | Confirm the finish line or choose manual timing. Wait for the clocks to sync. |
+| Missed crossings or extra times | Begin with **Medium**. Use **High** for distant runners or **Low** if shadows trigger false finishes. |
+| The site loads but pairing fails | Check that both phones use the same URL and that the entire project was deployed. Hosting only `public/` on a static site like GitHub Pages leaves out the pairing server. |
+| Connection interrupted | Keep both screens open. Wait until pending times reach the start phone before ending the race. |
 
-## Precisión y privacidad
+## Accuracy and privacy
 
-- Usá Tempo para **entrenamientos**. El cronómetro muestra centésimas. El audio, la cámara y la red pueden introducir error. Evitá los parlantes Bluetooth si querés reducir el retardo.
-- La cámara detecta movimiento sobre la línea. Dos corredores superpuestos o separados por menos de 240 ms pueden generar una sola marca.
-- El video se procesa en Meta. **Las fotos quedan en ese navegador** y los tiempos se guardan en ambos equipos. Descargá las fotos antes de borrar los datos del sitio.
-- Cada código admite dos equipos durante un máximo de cuatro horas y hasta 500 llegadas por carrera. El servidor guarda temporalmente las claves de reconexión y la última carrera. Salir desde el teléfono de Salida o dejar vencer la sesión elimina ese estado.
+- Tempo is for **training**. The display shows hundredths of a second. Audio latency, camera frame rate and network conditions affect accuracy. Avoid Bluetooth speakers to reduce delay.
+- The camera detects motion along the selected line. Runners who overlap or cross less than 240 ms apart may register as a single finish.
+- The finish phone processes the video. **Photos stay in that browser.** Both phones store times. Download photos before clearing site data.
+- A code connects two phones for up to four hours, with up to 500 finishes per race. The server temporarily stores reconnection keys and the most recent race. Leaving the session from Start or letting the session expire clears that state.
 
 <details>
-<summary><strong>Desarrollo y pruebas</strong></summary>
+<summary><strong>Development and tests</strong></summary>
 
-Después de `npm ci`, ejecutá `npm run dev`. Abrí [localhost:8787](http://localhost:8787/) en dos pestañas. Para probar con dos celulares usá el sitio HTTPS.
+After `npm ci`, run `npm run dev`. Open [localhost:8787](http://localhost:8787/) in two tabs. Use the HTTPS site to test with two phones.
 
-- `npm test` comprueba la sincronización, la detección, la geometría de la línea y los idiomas.
-- `npm run test:e2e` prueba el flujo completo con Playwright y una cámara simulada. Usa Edge en Windows. En otros sistemas instalá Chromium con `npx playwright install chromium`. Para probar tu sitio publicado, definí la variable `TEMPO_URL` con tu URL.
-- [public/](public/) contiene la interfaz. [server/worker.js](server/worker.js) gestiona las conexiones WebSocket en un Durable Object por código. Meta estima el desfase entre los dos relojes y resta el instante del bip a la hora corregida del cruce.
+- `npm test` checks synchronization, crossing detection, line geometry and translations.
+- `npm run test:e2e` runs browser tests with Playwright and a simulated camera. The tests use Edge on Windows. On other platforms install Chromium with `npx playwright install chromium`. Set `TEMPO_URL` to test your own deployment.
+- [public/](public/) contains the interface. [server/worker.js](server/worker.js) coordinates WebSockets through one Durable Object per pairing code. The finish phone estimates the clock offset and subtracts the time of the start beep from each corrected crossing time.
 
 </details>
 
-## Créditos
+## Credits
 
-**Autor original · Joaquín ([@FrenchBulldogDev](https://github.com/FrenchBulldogDev))**
+**Original author · Joaquín ([@FrenchBulldogDev](https://github.com/FrenchBulldogDev))**
 
-El código de Tempo se distribuye con la [licencia MIT](LICENSE). Conservá el aviso de autoría y la licencia al compartirlo.
+Tempo’s code is released under the [MIT License](LICENSE). Keep the copyright and license notices when sharing it.
 
-La tipografía Geist tiene su [propia licencia](public/geist-license.txt). Las voces «Ready» y «Set» se generaron con síntesis de voz de Windows. La [ilustración](ILUSTRACIONES.md) se creó con ImageGen.
+Geist has its [own font license](public/geist-license.txt). The “Ready” and “Set” cues were generated with Windows speech synthesis. The [illustration](ILUSTRACIONES.md) was created with ImageGen.
 
-[Informar un problema](https://github.com/FrenchBulldogDev/tempo-pista/issues/new) · [Abrir Tempo](https://tempo-pista.jl2525034.workers.dev/)
+[Report a problem](https://github.com/FrenchBulldogDev/tempo-pista/issues/new) · [Open Tempo](https://tempo-pista.jl2525034.workers.dev/)
